@@ -1,0 +1,11 @@
+{
+  "verified_at": "2026-12-04",
+  "brand": {"files": ["assets/logo.png", "assets/favicon.png"], "source": "https://sosdesentupidora.com.br/wp-content/uploads/2025/07/SOS-LOGO.png", "note": "Logotipo original; favicon redimensionado. Homologar utilização antes de implantação definitiva."},
+  "images": [
+    {"files": ["assets/hero.webp", "assets/hero-mobile.webp", "assets/pias.webp"], "source": "https://sosdesentupidora.com.br/wp-content/uploads/2025/07/desentupidora-zona-norte1-e1721997737132-1024x719-1.jpg", "note": "Fotografia publicada no site original. Recorte e compressão responsivos."},
+    {"files": ["assets/esgoto.webp"], "source": "https://sosdesentupidora.com.br/wp-content/uploads/2025/07/desentupir-caixa-de-gordura-limpar.webp", "note": "Fotografia publicada no site original. Autoria e licença não verificadas de forma independente."},
+    {"files": ["assets/calhas.webp"], "source": "https://sosdesentupidora.com.br/wp-content/uploads/2025/07/agora.jpg", "note": "Fotografia publicada no site original. Não apresentada como prova de serviço realizado pela empresa."}
+  ],
+  "font": {"file": "assets/manrope.ttf", "source": "https://github.com/google/fonts/tree/main/ofl/manrope", "license": "assets/manrope-OFL.txt"},
+  "business_content": {"sources": ["https://sosdesentupidora.com.br/", "https://sosdesentupidora.com.br/porto-alegre/", "https://sosdesentupidora.com.br/canoas/"], "scope": "Marca, catálogo, regiões e número comercial. Textos reescritos para a proposta."}
+}
